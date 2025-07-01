@@ -5,7 +5,7 @@
 <br>
 <p1 id="myText2"> You can reach me at:<p1>
 <div>
-  <a href="https://www.linkedin.com/in/mateuszkotwicki">https://www.linkedin.com/in/mateuszkotwicki</a>  
+  <a href=https://www.linkedin.com/in/mateuszkotwicki/"">https://www.linkedin.com/in/mateuszkotwicki</a>  
 </div>
 <br>
 <br>
