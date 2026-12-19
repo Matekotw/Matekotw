@@ -46,7 +46,7 @@ As part of my master's I'm learning **machine learning** and **large language mo
 | **Languages** | Java · Python · C++ |
 | **Backend** | Spring Boot · Spring Security · Spring Data JPA · FastAPI · Django · SQLAlchemy |
 | **Data** | PostgreSQL · SQLite · H2 · Flyway · Alembic migrations |
-| **Desktop** | JavaFX · Tkinter |
+| **Desktop** | JavaFX · Tkinter · NiceGUI |
 | **Tooling** | Git · Docker · GitHub Actions · Maven · Gradle · JUnit · Mockito · pytest · IntelliJ IDEA · PyCharm · VS Code |
 | **Learning** | Machine learning · LLMs |
 
