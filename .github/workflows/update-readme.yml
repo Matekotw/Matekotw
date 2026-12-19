@@ -33,7 +33,7 @@ jobs:
             echo "Nothing to commit"
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Matekotw"
+          git config user.email "160995475+Matekotw@users.noreply.github.com"
           git commit -am "chore: update recently pushed projects"
           git push
