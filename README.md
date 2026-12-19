@@ -56,4 +56,3 @@ Lately I'm learning **C++** to understand what happens under the hood: memory, p
 - [**Password-Manager**](https://github.com/Matekotw/Password-Manager): Desktop password generator and manager in Python/Tkinter: creates strong passwords, stores them in JSON and copies them to the clipboard. <sub>`Python` · 4 months ago</sub>
 <!-- RECENT:END -->
 
-<sub>This section updates itself daily with GitHub Actions.</sub>
