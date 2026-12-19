@@ -43,6 +43,7 @@ As part of my master's I'm learning **machine learning** and **large language mo
 
 | | |
 |---|---|
+| ⭐&nbsp;**Core** | **Java · Spring · Python · C++ · SQL · Docker · Linux · Git** |
 | ☕&nbsp;**Java** | Spring Boot · Spring Security · Spring Data JPA · JavaFX · Maven · Gradle · JUnit · Mockito |
 | 🐍&nbsp;**Python** | Django · Tkinter · NiceGUI · pytest |
 | 🌐&nbsp;**Backend** | REST API · SQL |
