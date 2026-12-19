@@ -8,7 +8,7 @@ As part of my master's I'm learning **machine learning** and **large language mo
 
 [LinkedIn](https://www.linkedin.com/in/mateuszkotwicki/) · [All repositories](https://github.com/Matekotw?tab=repositories)
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,spring,fastapi,django,postgres,sqlite,docker,git,githubactions&theme=dark" height="40" alt="Java, Python, C++, Spring, FastAPI, Django, PostgreSQL, SQLite, Docker, Git, GitHub Actions" />
+<img src="https://skillicons.dev/icons?i=java,python,cpp,spring,django,postgres,sqlite,docker,git,githubactions&theme=dark" height="40" alt="Java, Python, C++, Spring, Django, PostgreSQL, SQLite, Docker, Git, GitHub Actions" />
 
 #### 🔨 Selected projects
 
@@ -44,11 +44,11 @@ As part of my master's I'm learning **machine learning** and **large language mo
 | | |
 |---|---|
 | **Languages** | Java · Python · C++ |
-| **Backend** | Spring Boot · Spring Security · Spring Data JPA · FastAPI · Django · SQLAlchemy |
+| **Backend** | Spring Boot · Spring Security · Spring Data JPA · Django · REST API · SQL |
 | **Data** | PostgreSQL · SQLite · H2 · Flyway · Alembic migrations |
 | **Desktop** | JavaFX · Tkinter · NiceGUI |
 | **Tooling** | Git · Docker · GitHub Actions · Maven · Gradle · JUnit · Mockito · pytest · IntelliJ IDEA · PyCharm · VS Code |
-| **Learning** | Machine learning · LLMs |
+| **Learning** | C++ · Machine learning · LLMs |
 
 #### 📡 Recently pushed
 
