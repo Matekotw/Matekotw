@@ -8,7 +8,7 @@ As part of my master's I'm learning **machine learning** and **large language mo
 
 [LinkedIn](https://www.linkedin.com/in/mateuszkotwicki/) · [All repositories](https://github.com/Matekotw?tab=repositories)
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,spring,django,postgres,sqlite,docker,git,githubactions&theme=dark" height="40" alt="Java, Python, C++, Spring, Django, PostgreSQL, SQLite, Docker, Git, GitHub Actions" />
+<img src="https://skillicons.dev/icons?i=java,spring,python,cpp,postgres,docker,linux,git&theme=dark" height="40" alt="Java, Spring, Python, C++, PostgreSQL (SQL), Docker, Linux, Git" />
 
 #### 🔨 Selected projects
 
