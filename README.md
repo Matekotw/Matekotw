@@ -1,12 +1,13 @@
 ### Hi, I'm Mateusz 👋
 
-I'm a programming engineering student who builds **backend services** and **desktop apps**.
-Python and Java started as a challenge during my studies; now they're the tools I reach for every day.
-Lately I'm learning **C++** to understand what happens under the hood: memory, pointers and performance.
+I'm a programming engineering student who builds **backend services** and **desktop apps** in **Java**, **Python** and **C++**.
+Java and Python started as a challenge during my studies; now they're the tools I reach for every day.
+With **C++** I'm learning what happens under the hood: memory, pointers and performance.
+I'm also learning **machine learning** and **large language models (LLMs)**.
 
 [LinkedIn](https://www.linkedin.com/in/mateuszkotwicki/) · [All repositories](https://github.com/Matekotw?tab=repositories)
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,fastapi,django,spring,sqlite,git&theme=dark" height="40" alt="Python, Java, C++, FastAPI, Django, Spring, SQLite, Git" />
+<img src="https://skillicons.dev/icons?i=java,python,cpp,spring,fastapi,django,postgres,sqlite,docker,git,githubactions&theme=dark" height="40" alt="Java, Python, C++, Spring, FastAPI, Django, PostgreSQL, SQLite, Docker, Git, GitHub Actions" />
 
 #### 🔨 Selected projects
 
@@ -33,6 +34,7 @@ Lately I'm learning **C++** to understand what happens under the hood: memory, p
   </tr>
 </table>
 
+- **[TaskFlow](https://github.com/Matekotw/taskflow)**: REST API for team projects and tasks with JWT auth, member roles, validation, tests, Swagger, Docker and CI. <sub>`Java 21` `Spring Boot` `Spring Security` `PostgreSQL` `Flyway` `Docker`</sub>
 - **[H2dbSpringBootApp](https://github.com/Matekotw/H2dbSpringBootApp)**: REST API for a book collection. <sub>`Spring Boot` `Spring Data JPA` `H2`</sub>
 - **[Password-Manager](https://github.com/Matekotw/Password-Manager)**: generates strong passwords, saves them to JSON and copies them to the clipboard. <sub>`Python` `Tkinter`</sub>
 
@@ -40,11 +42,12 @@ Lately I'm learning **C++** to understand what happens under the hood: memory, p
 
 | | |
 |---|---|
-| **Languages** | Python · Java · C++ |
-| **Backend** | FastAPI · Django · Spring Boot · SQLAlchemy · Spring Data JPA |
-| **Data** | SQLite · H2 · Alembic migrations |
+| **Languages** | Java · Python · C++ |
+| **Backend** | Spring Boot · Spring Security · Spring Data JPA · FastAPI · Django · SQLAlchemy |
+| **Data** | PostgreSQL · SQLite · H2 · Flyway · Alembic migrations |
 | **Desktop** | JavaFX · Tkinter |
-| **Tooling** | Git · Gradle · pytest · IntelliJ IDEA · PyCharm · VS Code |
+| **Tooling** | Git · Docker · GitHub Actions · Maven · Gradle · JUnit · Mockito · pytest · IntelliJ IDEA · PyCharm · VS Code |
+| **Learning** | Machine learning · LLMs |
 
 #### 📡 Recently pushed
 
