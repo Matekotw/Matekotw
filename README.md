@@ -1,16 +1,39 @@
-### Hi, I'm Mateusz 👋
+## Hi, I'm Mateusz 👋
 
-I hold an **engineer's degree (BEng)** and I'm currently pursuing a **master's degree in Artificial Intelligence**.
-I build **backend services** and **desktop apps** in **Java**, **Python** and **C++**.
-Java and Python started as a challenge during my studies; now they're the tools I reach for every day.
-With **C++** I'm learning what happens under the hood: memory, pointers and performance.
-As part of my master's I'm learning **machine learning** and **large language models (LLMs)**.
+**Backend Developer · Java & Python · MSc student in Artificial Intelligence**
 
-[LinkedIn](https://www.linkedin.com/in/mateuszkotwicki/) · [All repositories](https://github.com/Matekotw?tab=repositories)
+I'm a software engineer (BEng) currently pursuing a **master's degree in Artificial Intelligence**.
+I build **backend services and REST APIs** in **Java (Spring Boot)** and **Python**, and desktop apps in JavaFX and Tkinter.
+I care about clean architecture, security and automated tests.
+I'm also deepening my **C++** and learning **machine learning** and **large language models (LLMs)**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mateuszkotwicki-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateuszkotwicki/)
+[![Repositories](https://img.shields.io/badge/GitHub-All%20repositories-181717?logo=github&logoColor=white)](https://github.com/Matekotw?tab=repositories)
 
 <img src="https://skillicons.dev/icons?i=java,spring,python,cpp,postgres,docker,linux,git&theme=dark" height="40" alt="Java, Spring, Python, C++, PostgreSQL (SQL), Docker, Linux, Git" />
 
-#### 🔨 Selected projects
+#### ⭐ Featured project
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Matekotw/taskflow"><img src="https://raw.githubusercontent.com/Matekotw/taskflow/main/docs/swagger-ui.jpg" alt="TaskFlow: Swagger UI" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Matekotw/taskflow">TaskFlow</a></b>: REST API for managing team projects and tasks.
+      <ul>
+        <li>JWT authentication with Spring Security and BCrypt</li>
+        <li>Role-based access: project owners and members</li>
+        <li>PostgreSQL with Flyway migrations</li>
+        <li>39 unit and controller tests, CI with GitHub Actions</li>
+        <li>Swagger UI docs and one-command Docker setup</li>
+      </ul>
+      <sub><code>Java 21</code> <code>Spring Boot</code> <code>Spring Security</code> <code>PostgreSQL</code> <code>Docker</code></sub>
+    </td>
+  </tr>
+</table>
+
+#### 🔨 More projects
 
 <table>
   <tr>
@@ -35,7 +58,6 @@ As part of my master's I'm learning **machine learning** and **large language mo
   </tr>
 </table>
 
-- **[TaskFlow](https://github.com/Matekotw/taskflow)**: REST API for team projects and tasks with JWT auth, member roles, validation, tests, Swagger, Docker and CI. <sub>`Java 21` `Spring Boot` `Spring Security` `PostgreSQL` `Flyway` `Docker`</sub>
 - **[H2dbSpringBootApp](https://github.com/Matekotw/H2dbSpringBootApp)**: REST API for a book collection. <sub>`Spring Boot` `Spring Data JPA` `H2`</sub>
 - **[Password-Manager](https://github.com/Matekotw/Password-Manager)**: generates strong passwords, saves them to JSON and copies them to the clipboard. <sub>`Python` `Tkinter`</sub>
 
