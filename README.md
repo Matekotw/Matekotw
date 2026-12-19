@@ -50,10 +50,10 @@ Lately I'm learning **C++** to understand what happens under the hood: memory, p
 
 <!-- RECENT:START -->
 - [**H2dbSpringBootApp**](https://github.com/Matekotw/H2dbSpringBootApp) <sub>`Java` · today</sub>
+- [**ToDo-Java**](https://github.com/Matekotw/ToDo-Java): Todo-Java <sub>`Java` · today</sub>
 - [**fastAPI-Python**](https://github.com/Matekotw/fastAPI-Python) <sub>`Python` · 4 months ago</sub>
 - [**JournalAPP-Django-Python**](https://github.com/Matekotw/JournalAPP-Django-Python) <sub>`Python` · 4 months ago</sub>
 - [**Password-Manager**](https://github.com/Matekotw/Password-Manager): simple password manager <sub>`Python` · 4 months ago</sub>
-- [**ToDo-Java**](https://github.com/Matekotw/ToDo-Java): Todo-Java <sub>`Java` · 1 year ago</sub>
 <!-- RECENT:END -->
 
 <sub>This section updates itself daily with GitHub Actions.</sub>
