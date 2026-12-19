@@ -1,9 +1,10 @@
 ### Hi, I'm Mateusz 👋
 
-I'm a programming engineering student who builds **backend services** and **desktop apps** in **Java**, **Python** and **C++**.
+I hold an **engineer's degree (BEng)** and I'm currently pursuing a **master's degree in Artificial Intelligence**.
+I build **backend services** and **desktop apps** in **Java**, **Python** and **C++**.
 Java and Python started as a challenge during my studies; now they're the tools I reach for every day.
 With **C++** I'm learning what happens under the hood: memory, pointers and performance.
-I'm also learning **machine learning** and **large language models (LLMs)**.
+As part of my master's I'm learning **machine learning** and **large language models (LLMs)**.
 
 [LinkedIn](https://www.linkedin.com/in/mateuszkotwicki/) · [All repositories](https://github.com/Matekotw?tab=repositories)
 
