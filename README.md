@@ -1,88 +1,59 @@
-<div align="center">
+### Hi, I'm Mateusz 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=720&height=60&lines=Hi%2C+I'm+Mateusz+Kotwicki+%F0%9F%91%8B;Python+%C2%B7+Java+%C2%B7+C%2B%2B;Backend+%26+desktop+apps" alt="Hi, I'm Mateusz Kotwicki" />
+I'm a programming engineering student who builds **backend services** and **desktop apps**.
+Python and Java started as a challenge during my studies; now they're the tools I reach for every day.
+Lately I'm learning **C++** to understand what happens under the hood: memory, pointers and performance.
 
-**Programming engineering student building backend and desktop apps.**
+[LinkedIn](https://www.linkedin.com/in/mateuszkotwicki/) · [All repositories](https://github.com/Matekotw?tab=repositories)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mateuszkotwicki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateuszkotwicki/)
-[![GitHub followers](https://img.shields.io/github/followers/Matekotw?style=for-the-badge&logo=github&label=Follow&color=24292f)](https://github.com/Matekotw)
+<img src="https://skillicons.dev/icons?i=python,java,cpp,fastapi,django,spring,sqlite,git&theme=dark" height="40" alt="Python, Java, C++, FastAPI, Django, Spring, SQLite, Git" />
 
-</div>
-
----
-
-### 👨‍💻 About me
-
-- 🎓 Studying **programming engineering**. Python and Java started as a challenge and became a passion
-- 🐍 I build **REST APIs and web apps** in Python (FastAPI, Django)
-- ☕ I make **Spring Boot services** and **JavaFX desktop apps** in Java
-- ⚙️ I'm getting deeper into **C++**: memory, performance and how things work under the hood
-- 🌱 Always learning: clean code, testing, databases
-
-### 🧰 Tech stack
-
-<p align="center">
-  <b>Languages</b><br/><br/>
-  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="56" alt="Python" /></a>&nbsp;&nbsp;
-  <a href="https://dev.java/"><img src="https://skillicons.dev/icons?i=java" height="56" alt="Java" /></a>&nbsp;&nbsp;
-  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="56" alt="C++" /></a>
-</p>
-
-<p align="center">
-  <b>Frameworks, databases &amp; tools</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=fastapi,django,spring,sqlite,postgres,html,css,git,github,gradle,idea,pycharm,vscode,linux&perline=14" alt="FastAPI, Django, Spring, SQLite, PostgreSQL, HTML, CSS, Git, GitHub, Gradle, IntelliJ, PyCharm, VS Code, Linux" />
-</p>
-
-### 🚀 Featured projects
+#### 🔨 Selected projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Matekotw/fastAPI-Python"><img src="https://raw.githubusercontent.com/Matekotw/scr-fastapi/HEAD/todo%20lista.png" alt="TodoApp screenshot" /></a>
-      <h4><a href="https://github.com/Matekotw/fastAPI-Python">TodoApp · FastAPI</a></h4>
-      Task manager with user accounts, JWT login, an admin panel and server-rendered pages.<br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-      <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+    <td width="33%" valign="top">
+      <a href="https://github.com/Matekotw/fastAPI-Python"><img src="https://raw.githubusercontent.com/Matekotw/scr-fastapi/HEAD/todo%20lista.png" alt="TodoApp: task list" /></a>
+      <br/><b><a href="https://github.com/Matekotw/fastAPI-Python">TodoApp</a></b>
+      <br/>Multi-user task manager with JWT auth, an admin role, DB migrations and tests.
+      <br/><sub><code>FastAPI</code> <code>SQLAlchemy</code> <code>Alembic</code> <code>pytest</code></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Matekotw/JournalAPP-Django-Python"><img src="https://raw.githubusercontent.com/Matekotw/journalappscr/HEAD/dashboard.png" alt="JournalApp screenshot" /></a>
-      <h4><a href="https://github.com/Matekotw/JournalAPP-Django-Python">JournalApp · Django</a></h4>
-      Personal journal for capturing thoughts, with registration, user profiles and profile pictures.<br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-      <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+    <td width="33%" valign="top">
+      <a href="https://github.com/Matekotw/JournalAPP-Django-Python"><img src="https://raw.githubusercontent.com/Matekotw/journalappscr/HEAD/dashboard.png" alt="JournalApp: dashboard" /></a>
+      <br/><b><a href="https://github.com/Matekotw/JournalAPP-Django-Python">JournalApp</a></b>
+      <br/>Personal journal with accounts, editable profiles and profile pictures.
+      <br/><sub><code>Django</code> <code>SQLite</code> <code>Bootstrap 5</code></sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Matekotw/ToDo-Java"><img src="https://raw.githubusercontent.com/Matekotw/scr-todo-java/HEAD/1.png" alt="ToDo-Java screenshot" /></a>
-      <h4><a href="https://github.com/Matekotw/ToDo-Java">ToDo-Java · JavaFX</a></h4>
-      Desktop to-do app with a Material Design interface, task cards and local storage.<br/><br/>
-      <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
-      <img src="https://img.shields.io/badge/JavaFX-007396?style=flat-square&logo=java&logoColor=white" alt="JavaFX" />
-      <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle" />
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/Matekotw/H2dbSpringBootApp">📚 H2dbSpringBootApp · Spring Boot</a></h4>
-      REST API for organising your book collection, built on Spring Data JPA and an in-memory H2 database.<br/><br/>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/H2_Database-1021FF?style=flat-square" alt="H2" />
-      <br/><br/>
-      <h4><a href="https://github.com/Matekotw/Password-Manager">🔐 Password Manager · Python</a></h4>
-      Desktop app that generates strong passwords, saves them to JSON and copies them to the clipboard.<br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Tkinter-FFD43B?style=flat-square&logo=python&logoColor=black" alt="Tkinter" />
+    <td width="33%" valign="top">
+      <a href="https://github.com/Matekotw/ToDo-Java"><img src="https://raw.githubusercontent.com/Matekotw/scr-todo-java/HEAD/1a.png" alt="ToDo-Java: main window" /></a>
+      <br/><b><a href="https://github.com/Matekotw/ToDo-Java">ToDo-Java</a></b>
+      <br/>Desktop task board with statuses, comments, input validation and local persistence.
+      <br/><sub><code>Java 21</code> <code>JavaFX</code> <code>MaterialFX</code></sub>
     </td>
   </tr>
 </table>
 
----
+- **[H2dbSpringBootApp](https://github.com/Matekotw/H2dbSpringBootApp)**: REST API for a book collection. <sub>`Spring Boot` `Spring Data JPA` `H2`</sub>
+- **[Password-Manager](https://github.com/Matekotw/Password-Manager)**: generates strong passwords, saves them to JSON and copies them to the clipboard. <sub>`Python` `Tkinter`</sub>
 
-<div align="center">
+#### 🧰 Tech I use
 
-💬 Feel free to reach out on <a href="https://www.linkedin.com/in/mateuszkotwicki/">LinkedIn</a>!
+| | |
+|---|---|
+| **Languages** | Python · Java · C++ |
+| **Backend** | FastAPI · Django · Spring Boot · SQLAlchemy · Spring Data JPA |
+| **Data** | SQLite · H2 · Alembic migrations |
+| **Desktop** | JavaFX · Tkinter |
+| **Tooling** | Git · Gradle · pytest · IntelliJ IDEA · PyCharm · VS Code |
 
-</div>
+#### 📡 Recently pushed
+
+<!-- RECENT:START -->
+- [**H2dbSpringBootApp**](https://github.com/Matekotw/H2dbSpringBootApp) <sub>`Java` · today</sub>
+- [**fastAPI-Python**](https://github.com/Matekotw/fastAPI-Python) <sub>`Python` · 4 months ago</sub>
+- [**JournalAPP-Django-Python**](https://github.com/Matekotw/JournalAPP-Django-Python) <sub>`Python` · 4 months ago</sub>
+- [**Password-Manager**](https://github.com/Matekotw/Password-Manager): simple password manager <sub>`Python` · 4 months ago</sub>
+- [**ToDo-Java**](https://github.com/Matekotw/ToDo-Java): Todo-Java <sub>`Java` · 1 year ago</sub>
+<!-- RECENT:END -->
+
+<sub>This section updates itself daily with GitHub Actions.</sub>
