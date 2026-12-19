@@ -47,7 +47,7 @@ As part of my master's I'm learning **machine learning** and **large language mo
 | 🐍&nbsp;**Python** | Django · Tkinter · NiceGUI · pytest |
 | 🌐&nbsp;**Backend** | REST API · SQL |
 | 🗄️&nbsp;**Data** | PostgreSQL · SQLite · H2 · Flyway · Alembic |
-| 🐳&nbsp;**DevOps** | Git · Docker · GitHub Actions |
+| 🐳&nbsp;**DevOps** | Linux · Git · Docker · GitHub Actions |
 | 🛠️&nbsp;**IDEs** | IntelliJ IDEA · PyCharm · VS Code |
 | 📚&nbsp;**Learning** | C++ · Machine learning · LLMs |
 
