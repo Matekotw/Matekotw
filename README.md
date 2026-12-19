@@ -49,8 +49,8 @@ Lately I'm learning **C++** to understand what happens under the hood: memory, p
 #### 📡 Recently pushed
 
 <!-- RECENT:START -->
-- [**H2dbSpringBootApp**](https://github.com/Matekotw/H2dbSpringBootApp): Spring Boot REST API for managing a book collection, using Spring Data JPA and an in-memory H2 database. <sub>`Java` · today</sub>
 - [**ToDo-Java**](https://github.com/Matekotw/ToDo-Java): Desktop task board built with JavaFX and MaterialFX: statuses, comments, input validation and local persistence. <sub>`Java` · today</sub>
+- [**H2dbSpringBootApp**](https://github.com/Matekotw/H2dbSpringBootApp): Spring Boot REST API for managing a book collection, using Spring Data JPA and an in-memory H2 database. <sub>`Java` · today</sub>
 - [**fastAPI-Python**](https://github.com/Matekotw/fastAPI-Python): Multi-user to-do app built with FastAPI: JWT authentication, admin role, SQLAlchemy + Alembic migrations, Jinja2 templates and pytest tests. <sub>`Python` · 4 months ago</sub>
 - [**JournalAPP-Django-Python**](https://github.com/Matekotw/JournalAPP-Django-Python): Personal journal web app built with Django: user accounts, editable profiles with pictures, and full CRUD for journal entries. <sub>`Python` · 4 months ago</sub>
 - [**Password-Manager**](https://github.com/Matekotw/Password-Manager): Desktop password generator and manager in Python/Tkinter: creates strong passwords, stores them in JSON and copies them to the clipboard. <sub>`Python` · 4 months ago</sub>
