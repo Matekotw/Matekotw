@@ -41,16 +41,16 @@ As part of my master's I'm learning **machine learning** and **large language mo
 
 #### 🧰 Tech I use
 
-| | |
+| Area | Technologies |
 |---|---|
 | ⭐&nbsp;**Core** | **Java · Spring · Python · C++ · SQL · Docker · Linux · Git** |
-| ☕&nbsp;**Java** | Spring Boot · Spring Security · Spring Data JPA · JavaFX · Maven · Gradle · JUnit · Mockito |
-| 🐍&nbsp;**Python** | Django · Tkinter · NiceGUI · pytest |
-| 🌐&nbsp;**Backend** | REST API · SQL |
-| 🗄️&nbsp;**Data** | PostgreSQL · SQLite · H2 · Flyway · Alembic |
-| 🐳&nbsp;**DevOps** | Linux · Git · Docker · GitHub Actions |
+| 🌐&nbsp;**Backend** | Spring Boot · Spring Security · Spring Data JPA · Django · REST API |
+| 🗄️&nbsp;**Databases** | PostgreSQL · SQLite · H2 · Flyway · Alembic |
+| 🖥️&nbsp;**Desktop** | JavaFX · Tkinter · NiceGUI |
+| 🧪&nbsp;**Testing** | JUnit · Mockito · pytest |
+| 🐳&nbsp;**DevOps** | Linux · Git · Docker · GitHub Actions · Maven · Gradle |
 | 🛠️&nbsp;**IDEs** | IntelliJ IDEA · PyCharm · VS Code |
-| 📚&nbsp;**Learning** | C++ · Machine learning · LLMs |
+| 📚&nbsp;**Learning** | Machine learning · LLMs |
 
 #### 📡 Recently pushed
 
