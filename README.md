@@ -59,6 +59,7 @@ I also write **C++** for **high-performance computing** (OpenMP, CUDA, MPI) and 
 </table>
 
 - **[H2dbSpringBootApp](https://github.com/Matekotw/H2dbSpringBootApp)**: REST API for a book collection. <sub>`Spring Boot` `Spring Data JPA` `H2`</sub>
+- **[rsa-ecdsa-attacks](https://github.com/Matekotw/rsa-ecdsa-attacks)**: RSA and ECDSA from scratch, with working attacks (Håstad broadcast, small exponent, ECDSA nonce reuse) and pytest tests. <sub>`Python` `Cryptography` `pytest`</sub>
 - **[Password-Manager](https://github.com/Matekotw/Password-Manager)**: generates strong passwords, saves them to JSON and copies them to the clipboard. <sub>`Python` `Tkinter`</sub>
 
 #### ⚡ High-performance computing
@@ -91,6 +92,7 @@ I also write **C++** for **high-performance computing** (OpenMP, CUDA, MPI) and 
 | 🗄️&nbsp;**Databases** | PostgreSQL · SQLite · H2 · Flyway · Alembic |
 | 🖥️&nbsp;**Desktop** | JavaFX · Tkinter · NiceGUI |
 | ⚡&nbsp;**HPC** | C++ · OpenMP · CUDA · MPI · SIMD (AVX2) |
+| 🔐&nbsp;**Security** | RSA · ECDSA · hash functions · BCrypt · JWT |
 | 🧪&nbsp;**Testing** | JUnit · Mockito · pytest |
 | 🐳&nbsp;**DevOps** | Linux · Git · Docker · GitHub Actions · Maven · Gradle |
 | 🛠️&nbsp;**IDEs** | IntelliJ IDEA · PyCharm · VS Code |
@@ -99,9 +101,9 @@ I also write **C++** for **high-performance computing** (OpenMP, CUDA, MPI) and 
 #### 📡 Recently pushed
 
 <!-- RECENT:START -->
+- [**rsa-ecdsa-attacks**](https://github.com/Matekotw/rsa-ecdsa-attacks): Textbook RSA and ECDSA from scratch in Python, with working attacks: small-exponent, Håstad broadcast, signature forgery and ECDSA nonce reuse. Plus a proof-of-work miner. <sub>`Python` · today</sub>
 - [**JournalAPP-Django-Python**](https://github.com/Matekotw/JournalAPP-Django-Python): Personal journal web app built with Django: user accounts, editable profiles with pictures, and full CRUD for journal entries. <sub>`Python` · today</sub>
 - [**fastAPI-Python**](https://github.com/Matekotw/fastAPI-Python): Multi-user to-do app built with FastAPI: JWT authentication, admin role, SQLAlchemy + Alembic migrations, Jinja2 templates and pytest tests. <sub>`Python` · today</sub>
 - [**ToDo-Java**](https://github.com/Matekotw/ToDo-Java): Desktop task board built with JavaFX and MaterialFX: statuses, comments, input validation and local persistence. <sub>`Java` · today</sub>
 - [**mpi-hybrid-matmul**](https://github.com/Matekotw/mpi-hybrid-matmul): Hybrid MPI + OpenMP matrix multiplication on a two-laptop cluster with load balancing <sub>`C` · today</sub>
-- [**openmp-simd-benchmark**](https://github.com/Matekotw/openmp-simd-benchmark): C++ CPU benchmark: std::thread, OpenMP, cache effects (matrix transpose) and AVX2/FMA SIMD <sub>`C++` · today</sub>
 <!-- RECENT:END -->
