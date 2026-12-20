@@ -83,4 +83,3 @@ I'm also deepening my **C++** and learning **machine learning** and **large lang
 - [**JournalAPP-Django-Python**](https://github.com/Matekotw/JournalAPP-Django-Python): Personal journal web app built with Django: user accounts, editable profiles with pictures, and full CRUD for journal entries. <sub>`Python` · 4 months ago</sub>
 - [**Password-Manager**](https://github.com/Matekotw/Password-Manager): Desktop password generator and manager in Python/Tkinter: creates strong passwords, stores them in JSON and copies them to the clipboard. <sub>`Python` · 4 months ago</sub>
 <!-- RECENT:END -->
-
