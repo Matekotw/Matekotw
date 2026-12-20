@@ -1,8 +1,8 @@
 ## Hi, I'm Mateusz 👋
 
-**Backend Developer · Java & Python · MSc student in Artificial Intelligence**
+**Backend Developer · Java & Python · MSc student in Computer Science**
 
-I'm a software engineer (BEng) currently pursuing a **master's degree in Artificial Intelligence**.
+I'm a software engineer (BEng) currently pursuing a **master's degree in Computer Science**.
 I build **backend services and REST APIs** in **Java (Spring Boot)** and **Python**, and desktop apps in JavaFX and Tkinter.
 I care about clean architecture, security and automated tests.
 I'm also deepening my **C++** and learning **machine learning** and **large language models (LLMs)**.
