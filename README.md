@@ -37,19 +37,13 @@ I also write **C++** for **high-performance computing** (OpenMP, CUDA, MPI) and 
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Matekotw/fastAPI-Python"><img src="https://raw.githubusercontent.com/Matekotw/fastAPI-Python/HEAD/docs/screenshots/todo-lista.png" alt="TodoApp: task list" /></a>
       <br/><b><a href="https://github.com/Matekotw/fastAPI-Python">TodoApp</a></b>
       <br/>Multi-user task manager with JWT auth, an admin role, DB migrations and tests.
       <br/><sub><code>FastAPI</code> <code>SQLAlchemy</code> <code>Alembic</code> <code>pytest</code></sub>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/Matekotw/JournalAPP-Django-Python"><img src="https://raw.githubusercontent.com/Matekotw/JournalAPP-Django-Python/HEAD/docs/screenshots/dashboard.png" alt="JournalApp: dashboard" /></a>
-      <br/><b><a href="https://github.com/Matekotw/JournalAPP-Django-Python">JournalApp</a></b>
-      <br/>Personal journal with accounts, editable profiles and profile pictures.
-      <br/><sub><code>Django</code> <code>SQLite</code> <code>Bootstrap 5</code></sub>
-    </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Matekotw/ToDo-Java"><img src="https://raw.githubusercontent.com/Matekotw/ToDo-Java/HEAD/docs/screenshots/1a.png" alt="ToDo-Java: main window" /></a>
       <br/><b><a href="https://github.com/Matekotw/ToDo-Java">ToDo-Java</a></b>
       <br/>Desktop task board with statuses, comments, input validation and local persistence.
@@ -58,9 +52,7 @@ I also write **C++** for **high-performance computing** (OpenMP, CUDA, MPI) and 
   </tr>
 </table>
 
-- **[H2dbSpringBootApp](https://github.com/Matekotw/H2dbSpringBootApp)**: REST API for a book collection. <sub>`Spring Boot` `Spring Data JPA` `H2`</sub>
 - **[rsa-ecdsa-attacks](https://github.com/Matekotw/rsa-ecdsa-attacks)**: RSA and ECDSA from scratch, with working attacks (Håstad broadcast, small exponent, ECDSA nonce reuse) and pytest tests. <sub>`Python` `Cryptography` `pytest`</sub>
-- **[Password-Manager](https://github.com/Matekotw/Password-Manager)**: generates strong passwords, saves them to JSON and copies them to the clipboard. <sub>`Python` `Tkinter`</sub>
 
 #### ⚡ High-performance computing
 
@@ -101,9 +93,9 @@ I also write **C++** for **high-performance computing** (OpenMP, CUDA, MPI) and 
 #### 📡 Recently pushed
 
 <!-- RECENT:START -->
-- [**rsa-ecdsa-attacks**](https://github.com/Matekotw/rsa-ecdsa-attacks): Textbook RSA and ECDSA from scratch in Python, with working attacks: small-exponent, Håstad broadcast, signature forgery and ECDSA nonce reuse. Plus a proof-of-work miner. <sub>`Python` · today</sub>
-- [**JournalAPP-Django-Python**](https://github.com/Matekotw/JournalAPP-Django-Python): Personal journal web app built with Django: user accounts, editable profiles with pictures, and full CRUD for journal entries. <sub>`Python` · today</sub>
-- [**fastAPI-Python**](https://github.com/Matekotw/fastAPI-Python): Multi-user to-do app built with FastAPI: JWT authentication, admin role, SQLAlchemy + Alembic migrations, Jinja2 templates and pytest tests. <sub>`Python` · today</sub>
 - [**ToDo-Java**](https://github.com/Matekotw/ToDo-Java): Desktop task board built with JavaFX and MaterialFX: statuses, comments, input validation and local persistence. <sub>`Java` · today</sub>
+- [**fastAPI-Python**](https://github.com/Matekotw/fastAPI-Python): Multi-user to-do app built with FastAPI: JWT authentication, admin role, SQLAlchemy + Alembic migrations, Jinja2 templates and pytest tests. <sub>`Python` · today</sub>
+- [**rsa-ecdsa-attacks**](https://github.com/Matekotw/rsa-ecdsa-attacks): Textbook RSA and ECDSA from scratch in Python, with working attacks: small-exponent, Håstad broadcast, signature forgery and ECDSA nonce reuse. Plus a proof-of-work miner. <sub>`Python` · today</sub>
 - [**mpi-hybrid-matmul**](https://github.com/Matekotw/mpi-hybrid-matmul): Hybrid MPI + OpenMP matrix multiplication on a two-laptop cluster with load balancing <sub>`C` · today</sub>
+- [**openmp-simd-benchmark**](https://github.com/Matekotw/openmp-simd-benchmark): C++ CPU benchmark: std::thread, OpenMP, cache effects (matrix transpose) and AVX2/FMA SIMD <sub>`C++` · today</sub>
 <!-- RECENT:END -->
